@@ -4,7 +4,7 @@
 
 A browser-based flowchart builder built with React and Vite. No back-end, no external diagram library — everything runs in the browser using a pure SVG canvas.
 
-Created by Simon Rundell, Dept of ITDD, Exeter College.
+Created by Simon Rundell, Dept of Cybersecurity and Digital Technologies, Exeter College.
 
 ---
 
@@ -253,7 +253,7 @@ Any modern browser (Chrome, Firefox, Edge, Safari). The File System Access API s
 
 ## License
 
-Copyright (c) 2026 Simon Rundell, Dept of ITDD, Exeter College.
+Copyright (c) 2026 Simon Rundell, Dept of Cybersecurity and Digital Technologies, Exeter College.
 
 This work is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
